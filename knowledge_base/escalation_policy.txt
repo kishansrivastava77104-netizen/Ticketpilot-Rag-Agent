@@ -1,0 +1,23 @@
+Escalation Policy
+SAMPLE POLICY - fictional, for demonstration only. Not a real company policy.
+
+1. When to escalate
+A ticket must be passed to a human agent when any of these apply: a safety hazard or personal injury; suspected fraud, an unauthorised transaction or account takeover; a threat of legal action or a complaint to a regulator; a request for an exception to any written policy; a duplicate charge or a payment missing for more than 7 business days; a parcel marked delivered but not received; or a situation that no written policy covers.
+
+2. Priority levels
+Urgent priority covers safety hazards, account takeover and unauthorised transactions. A human agent responds within 2 hours during business hours. High priority covers payment problems, lost parcels and legal threats, with a response within 1 business day. Normal priority covers exception requests and unclear policy questions, with a response within 2 business days.
+
+3. Business hours
+The human support team works Monday to Saturday from 9 AM to 7 PM India Standard Time, excluding public holidays. Urgent tickets received outside these hours are reviewed at the start of the next working day, so customers with an unauthorised transaction should contact their bank immediately.
+
+4. Handover information
+An escalation must record the ticket ID, the order ID if known, a short neutral summary of the problem, the steps already taken and the reason for escalation. Sensitive payment details must not be copied into the summary.
+
+5. What to tell the customer
+The customer should be told that the case is being passed to a human agent and given the relevant response time. Agents must not promise a particular outcome, refund, discount or exception. Agents should not say that a case has been escalated unless the escalation action has actually succeeded.
+
+6. Repeat contacts
+If a customer has contacted support three or more times about the same unresolved issue, the ticket is raised by one priority level. Abusive language does not reduce the priority of a genuine safety or payment problem, although agents may end a conversation that remains abusive after one warning.
+
+7. Questions outside policy
+When a customer asks about a programme, benefit or rule that does not appear in any written policy, the agent must say that the information cannot be confirmed. The agent must not guess, infer a rule from a similar topic or claim that the programme does not exist. The question may be escalated at normal priority so a human agent can answer it.

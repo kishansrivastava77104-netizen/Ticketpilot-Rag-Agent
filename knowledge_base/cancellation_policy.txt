@@ -1,0 +1,23 @@
+Cancellation Policy
+SAMPLE POLICY - fictional, for demonstration only. Not a real company policy.
+
+1. Cancelling before dispatch
+An order may be cancelled free of charge at any time before it is handed to the carrier. The order status must be Processing. The customer can cancel from the account page or ask support with the order ID. A confirmation message is sent once the cancellation has actually been recorded in the order system. Until that message is sent, the order should not be described as cancelled.
+
+2. Cancelling after dispatch
+An order with status Shipped or Out for Delivery cannot be cancelled. The customer may refuse the parcel at the door, or accept it and request a return under the refund policy. For a refused parcel, any refund starts only after the parcel returns to the warehouse and passes inspection, and the return shipping fee of INR 99 is deducted. A delivered order cannot be cancelled and must follow the refund policy.
+
+3. Items that cannot be cancelled
+Personalised or custom-made products cannot be cancelled once production has started, which is normally 12 hours after the order is placed. Digital downloads and licence keys cannot be cancelled after the key or download link has been issued.
+
+4. Partial cancellation
+In an order with several items, individual items may be cancelled before dispatch. If the remaining order value falls below INR 499, the standard shipping fee of INR 49 is applied and deducted from the refund. Bundle offers cannot be partly cancelled; the whole bundle must be cancelled together.
+
+5. Money back after cancellation
+For prepaid orders, the refund is initiated within 2 business days of the recorded cancellation and returns to the original payment method. Card and net banking credits normally appear within 5 to 7 business days, and UPI or wallet credits within 1 to 3 business days. Cash on delivery orders need no refund because no money has been collected. Coupons used on a cancelled order are restored if they have not expired.
+
+6. Cancellations by the company
+The company may cancel an order if an item is out of stock, the price was listed in obvious error, the address is not serviceable or the payment fails a security check. In these cases the customer is informed within 1 business day and receives a full refund including shipping charges. Disputes about a cancellation made by the company are escalated to a human agent.
+
+7. Support guidance
+Agents must check the current order status before stating whether a cancellation is possible. A request received before dispatch but not yet recorded should be escalated at once so that a human agent can try to hold the parcel. Agents must not guarantee that the hold will succeed.

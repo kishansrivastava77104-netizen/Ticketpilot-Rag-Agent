@@ -1,0 +1,19 @@
+test_cache_reused_on_second_run (test_offline.Tests.test_cache_reused_on_second_run) ... [cache] Total chunks: 11 | New embeddings: 11 | Reused: 0
+[cache] Total chunks: 11 | New embeddings: 0 | Reused: 11
+ok
+test_chunks_keep_all_words_and_size (test_offline.Tests.test_chunks_keep_all_words_and_size) ... ok
+test_citation_matches_real_chunk (test_offline.Tests.test_citation_matches_real_chunk) ... [cache] Total chunks: 11 | New embeddings: 11 | Reused: 0
+[cache] Total chunks: 11 | New embeddings: 0 | Reused: 11
+ok
+test_cosine (test_offline.Tests.test_cosine) ... ok
+test_fake_citation_rejected (test_offline.Tests.test_fake_citation_rejected) ... [cache] Total chunks: 11 | New embeddings: 11 | Reused: 0
+ok
+test_round_cap (test_offline.Tests.test_round_cap) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.010s
+
+OK
+
+NOT RUN: tests/live_check.py (no LLM key) and the real embedding model (download blocked in the build environment).
+embeddings_cache.json is created on your first run.

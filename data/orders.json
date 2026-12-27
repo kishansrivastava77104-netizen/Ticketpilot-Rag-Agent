@@ -1,0 +1,6 @@
+{
+ "ORD1001": {"item": "Wireless Headphones", "status": "Delivered", "days_since_delivery": 10, "amount": 2499, "final_sale": false},
+ "ORD1002": {"item": "Smart Watch", "status": "Shipped", "shipping_type": "standard", "business_days_past_estimate": 4, "amount": 4999},
+ "ORD1003": {"item": "Backpack", "status": "Processing", "amount": 1299},
+ "ORD1004": {"item": "Bluetooth Speaker", "status": "Delivered", "days_since_delivery": 45, "amount": 1899, "final_sale": false}
+}

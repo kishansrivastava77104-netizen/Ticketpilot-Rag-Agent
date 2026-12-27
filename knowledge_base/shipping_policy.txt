@@ -1,0 +1,23 @@
+Shipping Policy
+SAMPLE POLICY - fictional, for demonstration only. Not a real company policy.
+
+1. Processing time
+Orders are packed and handed to the carrier within 2 business days of payment confirmation. Orders placed after 2 PM, on Sundays or on public holidays are treated as placed on the next business day. Personalised products need up to 5 business days of processing. During announced sale events, processing may take up to 4 business days.
+
+2. Delivery estimates
+Standard delivery takes 3 to 7 business days after dispatch for metro cities and 5 to 10 business days for other locations. Express delivery takes 1 to 3 business days after dispatch and is available only for selected pin codes. Delivery dates shown at checkout are estimates and are not guaranteed for standard delivery.
+
+3. Delayed shipments
+A shipment is considered delayed when it has not arrived within 2 business days after the latest estimated delivery date. For a delayed shipment, support checks the tracking status, shares it with the customer and opens a carrier investigation. The carrier has 5 business days to respond. A delayed standard shipment does not by itself give a right to a refund. A delayed express shipment qualifies for a refund of the express delivery fee, unless the delay was caused by severe weather, government restrictions, an incorrect address or the recipient being unavailable.
+
+4. Lost parcels
+A parcel is treated as lost when tracking has not updated for 10 consecutive business days, or when the carrier confirms the loss. The customer may then choose a free replacement, subject to stock, or a full refund including shipping charges. If tracking says delivered but the customer did not receive the parcel, the customer must report it within 3 calendar days of the recorded delivery. These reports are reviewed by a human agent.
+
+5. Delivery attempts and addresses
+The carrier makes up to 3 delivery attempts. After the third failed attempt the parcel returns to the warehouse, and a redelivery fee of INR 79 applies. An address can be changed only before dispatch. After dispatch, support cannot guarantee that the carrier will redirect the parcel.
+
+6. Shipping charges
+Standard delivery is free for orders of INR 499 or more and costs INR 49 for smaller orders. Express delivery costs INR 149 regardless of order value. The company currently ships only within India, and requests for delivery to other countries cannot be accepted.
+
+7. Communication rules
+Support agents may quote the estimated range and the current tracking status, but must not promise an exact arrival date unless the carrier has provided one. Compensation other than what is written in this policy needs approval from a supervisor.

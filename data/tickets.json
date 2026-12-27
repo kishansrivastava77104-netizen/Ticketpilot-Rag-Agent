@@ -1,0 +1,6 @@
+[
+ {"ticket_id": "T001", "message": "I want a refund for order ORD1001. I have not used the headphones."},
+ {"ticket_id": "T002", "message": "My order ORD1002 is late. Where is it and what can you do?"},
+ {"ticket_id": "T003", "message": "Please cancel my order ORD1003."},
+ {"ticket_id": "T004", "message": "Do you offer a student discount programme? What percentage do I get?"}
+]

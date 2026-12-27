@@ -1,0 +1,29 @@
+Payment Policy
+SAMPLE POLICY - fictional, for demonstration only. Not a real company policy.
+
+1. Accepted methods
+Customers may pay by credit card, debit card, UPI, net banking, store wallet or cash on delivery. Payments are accepted in Indian rupees only. Cash on delivery is available for orders up to INR 5000 at serviceable pin codes and carries no extra fee.
+
+2. Failed payments
+If money leaves the customer account but no order is created, the amount is normally reversed automatically by the bank within 5 to 7 business days. If it has not returned after 7 business days, the customer should share the transaction reference number and the date of payment, and the case is escalated to the payments team.
+
+3. Duplicate charges
+When the same order is charged twice, the payments team verifies both transactions within 2 business days. A confirmed duplicate charge is refunded to the original payment method within 5 to 7 business days of confirmation. Duplicate charge reports must be handled by a human agent, and support must not confirm a duplicate before verification.
+
+4. Coupons and offers
+Only one coupon may be used per order. Coupons cannot be added after the order is placed, cannot be exchanged for cash and do not apply to gift cards. Expired coupons are not reissued.
+
+5. Price changes
+The price charged is the price shown when the order was placed. The company does not offer price protection: if a product becomes cheaper after purchase, the difference is not refunded or credited.
+
+6. Store wallet and gift cards
+Gift cards are valid for 12 months from the date of purchase and cannot be refunded or converted to cash. Wallet balance created by a refund does not expire. Promotional wallet credit expires 90 days after it is added.
+
+7. Invoices
+A tax invoice is available in the account page once the order is dispatched. Changes to the name or tax number on an invoice can be requested only before dispatch.
+
+8. Security rules
+Support staff never ask for a full card number, CVV, PIN, password or one-time password. Customers who share these details should be told to contact their bank. Any report of an unauthorised transaction or account takeover must be escalated to a human agent immediately, and the customer should be advised to block the affected card or account with the bank without waiting for the investigation.
+
+9. Instalments
+Instalment or EMI plans are offered by the customer bank, not by the company. Interest, processing charges and foreclosure rules are decided by that bank.
